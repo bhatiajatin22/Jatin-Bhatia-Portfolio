@@ -1,0 +1,118 @@
+{
+  "basics": {
+    "name": "Jatin Bhatia",
+    "title": "Software Tester QA Engineer",
+    "summary": "Results-driven Software Tester with over 6+ years of experience in Software Testing & Quality Assurance, ensuring the delivery of high-quality applications. Skilled in both Manual and Automation Testing, with expertise in Selenium WebDriver with Java, API testing, and Test Management Tools. Adept at identifying software defects, improving testing processes, and collaborating with development teams to enhance product quality. A passionate QA professional committed to continuous improvement and delivering bug-free, high-performing software solutions by applying best testing practices and automation strategies.",
+    "location": "Gurugram, Haryana, India",
+    "email": "bhatiajatin@yahoo.in",
+    "phone": "",
+    "links": [
+      { "name": "LinkedIn", "url": "www.linkedin.com/in/jatinbhatiaqa" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Unifocus",
+      "role": "Quality Assurance Engineer",
+      "dates": "July 2025 - Present (9 months)",
+      "location": "Gurugram, Haryana, India",
+      "bullets": [
+        "Contributed to Fast Onboarding (Mid-Market) and Inspection 2.0 by participating in requirement discussions and Agile ceremonies, ensuring 95%+ requirement-to-test coverage.",
+        "Created and maintained 150+ test cases in TestRail, executing UI, functional, regression, and sanity testing, identifying 120+ defects pre-release.",
+        "Performed API testing (Postman) and DB testing (SQL) for 40+ APIs, validating data integrity and backend integrations, reducing data defects by 30%.",
+        "Supported automation execution and defect management (JIRA), improving regression turnaround time and reducing manual effort by 25%."
+      ]
+    },
+    {
+      "company": "Prescient Healthcare Group",
+      "role": "Software Tester",
+      "dates": "November 2021 - July 2025 (3 years 9 months)",
+      "location": "Gurugram, Haryana, India",
+      "bullets": [
+        "Designed, developed, and executed 700+ comprehensive test cases using AIO Test Management Tool, achieving 95%+ test coverage across multiple application modules.",
+        "Performed Functional, Regression, and Sanity testing across four upper environments of InflexionRx, identifying and documenting 250+ defects, reducing production issues by 30%.",
+        "Developed and maintained 200+ automated test scripts using Selenium WebDriver with Java and TestNG, enhancing test efficiency and reliability, reducing manual efforts by 40%.",
+        "Conducted 300+ API tests using Postman and Swagger, ensuring 100% validation of request/response payloads and seamless backend integration.",
+        "Led end-to-end testing for the Prescient Mobile App on both iOS and Android, executing 250+ test scenarios via TestFlight and APK installations, ensuring 99% app stability before release.",
+        "Managed 500+ defect reports using JIRA and documented testing processes in Confluence, enhancing cross-team collaboration and resolution time by 25%.",
+        "Performed Root Cause Analysis (RCA) on 50+ production bugs, identifying recurring issues and implementing solutions that improved software quality by 20%.",
+        "Delivered 15+ sprint demos to stakeholders, ensuring 100% alignment with business requirements and user expectations."
+      ]
+    },
+    {
+      "company": "Clix Capital",
+      "role": "Quality Assurance Engineer ( Assistant Manager IT )",
+      "dates": "November 2019 - October 2021 (2 years)",
+      "location": "Gurgaon, Haryana, India",
+      "bullets": [
+        "Designed, reviewed, and executed 350+ test cases to ensure comprehensive test coverage up to 100%.",
+        "Conducted manual testing of the Loan Origination System (LOS), validating 100+ business workflows and system functionalities.",
+        "Reviewed 50+ designs and technical specifications, ensuring 100% compliance with business and regulatory requirements.",
+        "Identified, documented, and tracked 200+ defects using JIRA, ensuring timely resolution by coordinating with the development and product team."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "95%+",
+      "subtitle": "Test Coverage",
+      "context": "Achieved 95%+ test coverage across multiple application modules using AIO Test Management Tool."
+    },
+    {
+      "title": "30%",
+      "subtitle": "Reduction in Production Issues",
+      "context": "Identified and documented 250+ defects across four upper environments of InflexionRx."
+    },
+    {
+      "title": "40%",
+      "subtitle": "Manual Effort Reduction",
+      "context": "Developed and maintained 200+ automated test scripts using Selenium WebDriver with Java and TestNG."
+    },
+    {
+      "title": "25%",
+      "subtitle": "Faster Resolution Time",
+      "context": "Managed 500+ defect reports using JIRA and documented testing processes in Confluence."
+    },
+    {
+      "title": "20%",
+      "subtitle": "Software Quality Improvement",
+      "context": "Performed Root Cause Analysis (RCA) on 50+ production bugs."
+    }
+  ],
+  "projects": [],
+  "skills": [
+    {
+      "category": "Top Skills",
+      "items": ["Database Testing", "Object-Oriented Programming (OOP)", "Selenium WebDriver"]
+    },
+    {
+      "category": "Languages",
+      "items": ["English (Professional Working)"]
+    },
+    {
+      "category": "Tools & Technologies",
+      "items": ["Manual Testing", "API Testing", "Selenium Web Automation", "TestNG", "Postman", "Java", "TestRail", "SQL", "JIRA", "AIO Test Management Tool", "Swagger", "TestFlight", "Confluence"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Panipat institue of engineering and technology",
+      "degree": "Bachelor of Technology (B.Tech.), Computer science engineering",
+      "dates": "August 2015 - May 2019"
+    },
+    {
+      "institution": "Pratap Public School, karnal",
+      "degree": "12th CBSE BOARD, Non-Medical",
+      "dates": "April 2014 - March 2015"
+    }
+  ],
+  "certifications": [
+    "Master of Business Administration - Information Technology and Systems Management",
+    "Microsoft Certified Solutions Associate (MCSA)",
+    "Microsoft Certified Solutions Expert (MCSE)"
+  ],
+  "awards": [
+    "Spot Award"
+  ],
+  "extra": []
+}
